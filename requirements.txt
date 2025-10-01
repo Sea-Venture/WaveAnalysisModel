@@ -1,0 +1,5 @@
+Flask>=2.0
+requests>=2.0
+pandas>=1.5
+python-dateutil
+pytz
